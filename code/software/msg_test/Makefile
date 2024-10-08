@@ -24,5 +24,11 @@ $(TARGET).hex: $(OBJECTS)
 %.o : %.asm
 	$(VASM) $(ASFLAGS) -L $(basename $<).lst -o $@ $<
 
-.PHONY: all clean
+info:
+	@echo -e "MAKEFILE_LIST:\t$(MAKEFILE_LIST)"
+	@echo -e "TARGET: \t$(TARGET)"
+	@echo -e "OBJECTS:\t$(OBJECTS)"
+	@echo -e "SOURCES:\t$(SOURCES)"
+
+.PHONY: all clean info
 

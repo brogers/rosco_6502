@@ -69,7 +69,7 @@ outbyte:        pha                     ; save a for lsd.
 
 RUNMSG          asciiz  "Message Test Running.", $D, $A
 
-                incbin  "/Users/kenj/Dev/Rosco_Dev/rosco_6502/code/firmware/firstboot/wozmon.asm"
+                incbin  "wozmon.asm"
 
 EXITMSG         ascii   $D, $A, "Exit."
 EOLMSG          asciiz  $D, $A
